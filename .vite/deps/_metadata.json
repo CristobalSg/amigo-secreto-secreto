@@ -1,0 +1,46 @@
+{
+  "hash": "ca93ff25",
+  "configHash": "ba33003d",
+  "lockfileHash": "8248b982",
+  "browserHash": "96e7ad6d",
+  "optimized": {
+    "canvas-confetti": {
+      "src": "../../node_modules/.pnpm/canvas-confetti@1.9.4/node_modules/canvas-confetti/dist/confetti.module.mjs",
+      "file": "canvas-confetti.js",
+      "fileHash": "b8151a42",
+      "needsInterop": false
+    },
+    "lucide-react": {
+      "src": "../../node_modules/.pnpm/lucide-react@0.577.0_react@19.3.1/node_modules/lucide-react/dist/esm/lucide-react.js",
+      "file": "lucide-react.js",
+      "fileHash": "7d17ddf8",
+      "needsInterop": false
+    },
+    "react": {
+      "src": "../../node_modules/.pnpm/react@19.3.1/node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "657dd99c",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/.pnpm/react-dom@19.3.1_react@19.3.1/node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "d8bf83bf",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/.pnpm/react@19.3.1/node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "0ff6fc92",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-PI5RMILL": {
+      "file": "chunk-PI5RMILL.js"
+    },
+    "chunk-PX6F3LHL": {
+      "file": "chunk-PX6F3LHL.js"
+    }
+  }
+}
